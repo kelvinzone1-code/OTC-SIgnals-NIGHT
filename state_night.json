@@ -1,1 +1,1 @@
-{"signals": [{"ts": 1798255260, "day": "2026-12-25", "pair": "GBPUSD-OTC", "direction": "CALL", "entry_ts": 1798255440, "levels": ["LOSS", "WIN"], "win_level": 1, "result": "WIN"}, {"ts": 1798512168, "day": "2026-12-28", "pair": "GBPUSD-OTC", "direction": "PUT", "entry_ts": 1798512360, "levels": ["WIN"], "win_level": 0, "result": "WIN"}], "summary_day": "2026-12-31"}
+{"signals": [{"ts": 1798512168, "day": "2026-12-28", "pair": "GBPUSD-OTC", "direction": "PUT", "entry_ts": 1798512360, "levels": ["WIN"], "win_level": 0, "result": "WIN"}], "summary_day": "2027-01-01"}
